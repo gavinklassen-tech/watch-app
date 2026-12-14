@@ -1,0 +1,11 @@
+name: Test cloud Mac
+on: workflow_dispatch
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    steps:
+      - name: Check the Mac
+        run: |
+          sw_vers
+          xcodebuild -version
